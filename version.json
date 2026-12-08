@@ -1,8 +1,13 @@
 {
-  "version": "1.18.115",
-  "build": 256,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.115/aTAS-v1.18.115.apk",
+  "version": "1.18.116",
+  "build": 257,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.116/aTAS-v1.18.116.apk",
   "notes": [
-    "Reminders now play aTAS's own soft chime (three rising bell notes) instead of the phone's usual notification sound, so you can tell an aTAS reminder apart. It follows your phone's notification volume, and silent mode still keeps it quiet. Try it in Me → Reminders → Send a test."
+    "A new look. The tabs are now Today, History, Requests and Me.",
+    "Today: the ring glows softly, and the dot on it blinks green while you work, yellow on a break, orange when the break runs over, purple in overtime, and green once you check out. Under the ring, your shift shows as a bar from start to end, with when it starts and its length and break. Today's punches show as a timeline with where each was made and On time, Late, Early out or break tags.",
+    "History: this month's hours worked with Present, Late and Absent counts and the PDF, a calendar with a dot for each day, and the day's in and out times with the hours worked between them.",
+    "Requests: your leave, overtime, late and early-out requests in one list, with All, Pending, Approved and Rejected filters. Request leave shows your balances.",
+    "Me: your profile with your attendance and leave balances, then Settings and Sign out.",
+    "The loading screen has a sky with clouds and birds."
   ]
 }
