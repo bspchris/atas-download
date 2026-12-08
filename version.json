@@ -1,9 +1,8 @@
 {
-  "version": "1.18.114",
-  "build": 255,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.114/aTAS-v1.18.114.apk",
+  "version": "1.18.115",
+  "build": 256,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.115/aTAS-v1.18.115.apk",
   "notes": [
-    "The first open of the day is quicker. While you use the app, it gets tomorrow's Today ready on your phone, so the next morning Today and the Check In button show straight away and are checked against aTAS behind. Your punch is still checked against aTAS before it is saved.",
-    "In the morning, the app renews its sign-in before asking for your data, instead of being refused first and asking again, and it reads your attendance figures together with your punches. Fresh data arrives sooner."
+    "Reminders now play aTAS's own soft chime (three rising bell notes) instead of the phone's usual notification sound, so you can tell an aTAS reminder apart. It follows your phone's notification volume, and silent mode still keeps it quiet. Try it in Me → Reminders → Send a test."
   ]
 }
