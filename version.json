@@ -1,13 +1,8 @@
 {
-  "version": "1.18.116",
-  "build": 257,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.116/aTAS-v1.18.116.apk",
+  "version": "1.18.117",
+  "build": 258,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.117/aTAS-v1.18.117.apk",
   "notes": [
-    "A new look. The tabs are now Today, History, Requests and Me.",
-    "Today: the ring glows softly, and the dot on it blinks green while you work, yellow on a break, orange when the break runs over, purple in overtime, and green once you check out. Under the ring, your shift shows as a bar from start to end, with when it starts and its length and break. Today's punches show as a timeline with where each was made and On time, Late, Early out or break tags.",
-    "History: this month's hours worked with Present, Late and Absent counts and the PDF, a calendar with a dot for each day, and the day's in and out times with the hours worked between them.",
-    "Requests: your leave, overtime, late and early-out requests in one list, with All, Pending, Approved and Rejected filters. Request leave shows your balances.",
-    "Me: your profile with your attendance and leave balances, then Settings and Sign out.",
-    "The loading screen has a sky with clouds and birds."
+    "A new opening screen. When the app starts, the aTAS logo pops into a circle while a teal ring fills around it, a green tick pops on as if you just checked in, and \"Your attendance, in your pocket.\" slides in, large and bold. Tap to skip it."
   ]
 }
