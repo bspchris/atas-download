@@ -1,8 +1,10 @@
 {
-  "version": "1.18.117",
-  "build": 258,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.117/aTAS-v1.18.117.apk",
+  "version": "1.18.118",
+  "build": 259,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.118/aTAS-v1.18.118.apk",
   "notes": [
-    "A new opening screen. When the app starts, the aTAS logo pops into a circle while a teal ring fills around it, a green tick pops on as if you just checked in, and \"Your attendance, in your pocket.\" slides in, large and bold. Tap to skip it."
+    "Request leave: add a picture, for example a medical certificate, from your photo gallery or taken with the camera. It is optional, and your manager sees it with the request. Bosma only for now.",
+    "Me: Face check-in, Fingerprint, PIN and Theme have new colourful icons, and the reminders note is shorter.",
+    "The opening screen now stays until \"Your attendance, in your pocket.\" is fully in place (it could close too early on iPhone)."
   ]
 }
