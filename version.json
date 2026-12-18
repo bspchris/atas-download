@@ -1,10 +1,8 @@
 {
-  "version": "1.18.118",
-  "build": 259,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.118/aTAS-v1.18.118.apk",
+  "version": "1.18.119",
+  "build": 260,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.119/aTAS-v1.18.119.apk",
   "notes": [
-    "Request leave: add a picture, for example a medical certificate, from your photo gallery or taken with the camera. It is optional, and your manager sees it with the request. Bosma only for now.",
-    "Me: Face check-in, Fingerprint, PIN and Theme have new colourful icons, and the reminders note is shorter.",
-    "The opening screen now stays until \"Your attendance, in your pocket.\" is fully in place (it could close too early on iPhone)."
+    "Phone pass at the kiosk (bsbdemo only for now): tap Pass at the top of the app to show a QR code, then at the Kiosk Terminal tap \"Check in with phone pass\" and hold your phone up to the camera, instead of a face scan. The code changes every 30 seconds and works once, so a photo of it can't be used."
   ]
 }
