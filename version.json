@@ -1,10 +1,8 @@
 {
-  "version": "1.18.120",
-  "build": 263,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.120/aTAS-v1.18.120.apk",
+  "version": "1.18.121",
+  "build": 264,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.121/aTAS-v1.18.121.apk",
   "notes": [
-    "Request leave: the picture (for example a medical certificate) now works on bsbdemo too.",
-    "Your Race, which HR can now set in aTAS Cloud, is never kept on your phone; a copy kept by an older version is removed when the app opens.",
-    "Behind the scenes: the app can now be built for Google Play, where updates come through Play instead of Check for updates. The app you download today works as before."
+    "A public holiday now shows on Today even when no shift is set for that day (for example Christmas): \"public holiday\" and \"Happy Christmas Day\" instead of \"No shift has been assigned\". Overtime check-in works as on any public holiday."
   ]
 }
