@@ -1,8 +1,10 @@
 {
-  "version": "1.18.121",
-  "build": 264,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.121/aTAS-v1.18.121.apk",
+  "version": "1.18.122",
+  "build": 265,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.122/aTAS-v1.18.122.apk",
   "notes": [
-    "A public holiday now shows on Today even when no shift is set for that day (for example Christmas): \"public holiday\" and \"Happy Christmas Day\" instead of \"No shift has been assigned\". Overtime check-in works as on any public holiday."
+    "New opening screen: a photo of a staff member checking in with her face on her phone, the aTAS mark with \"Time & Attendance\", a green scan and tick, and \"Your attendance, in your pocket.\" A tap still skips it.",
+    "New sign-in screen: a large picture of a staff member with her checked-in phone, a clock and a location pin, which gently moves, then the headline and the same buttons as before (Register with QR, sign up with your phone number, Login with JET).",
+    "Ramadhan: on a day with a Ramadhan shift set in aTAS Cloud, Today shows a gold \"Ramadhan Kareem\" look with a moon and stars, and \"Ramadhan hours\" on the shift. Other days look as before."
   ]
 }
