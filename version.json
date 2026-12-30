@@ -1,10 +1,10 @@
 {
-  "version": "1.18.122",
-  "build": 265,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.122/aTAS-v1.18.122.apk",
+  "version": "1.18.123",
+  "build": 267,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.123/aTAS-v1.18.123.apk",
   "notes": [
-    "New opening screen: a photo of a staff member checking in with her face on her phone, the aTAS mark with \"Time & Attendance\", a green scan and tick, and \"Your attendance, in your pocket.\" A tap still skips it.",
-    "New sign-in screen: a large picture of a staff member with her checked-in phone, a clock and a location pin, which gently moves, then the headline and the same buttons as before (Register with QR, sign up with your phone number, Login with JET).",
-    "Ramadhan: on a day with a Ramadhan shift set in aTAS Cloud, Today shows a gold \"Ramadhan Kareem\" look with a moon and stars, and \"Ramadhan hours\" on the shift. Other days look as before."
+    "Managers and admins (Bosma): a new Requests tab in the Admin Panel lists leave and overtime waiting for you. Open one to approve it as paid or unpaid, or reject it with a reason.",
+    "Managers and admins (Bosma): your phone can ring when someone applies for leave or has overtime to approve, even with the app closed. HR chooses who gets these. \"Send me a test notification\" in Requests checks that it works on your phone.",
+    "Annual leave (Bosma): once HR switches on the leave rules in aTAS Cloud, your balance here includes days carried forward, probation and expiry, the same as in aTAS Cloud. Until then it stays as it is."
   ]
 }
