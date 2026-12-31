@@ -1,10 +1,10 @@
 {
-  "version": "1.18.123",
-  "build": 267,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.123/aTAS-v1.18.123.apk",
+  "version": "1.18.124",
+  "build": 270,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.124/aTAS-v1.18.124.apk",
   "notes": [
-    "Managers and admins (Bosma): a new Requests tab in the Admin Panel lists leave and overtime waiting for you. Open one to approve it as paid or unpaid, or reject it with a reason.",
-    "Managers and admins (Bosma): your phone can ring when someone applies for leave or has overtime to approve, even with the app closed. HR chooses who gets these. \"Send me a test notification\" in Requests checks that it works on your phone.",
-    "Annual leave (Bosma): once HR switches on the leave rules in aTAS Cloud, your balance here includes days carried forward, probation and expiry, the same as in aTAS Cloud. Until then it stays as it is."
+    "Managers and admins (Bosma): on Android, leave and overtime notifications now also show and ring while aTAS is open. Before, they came only when the app was closed or in the background, so \"Send me a test notification\" seemed to do nothing.",
+    "Admin Panel (phones): the tabs are on one line, and Requests has a tidier top.",
+    "If notifications can't be set up on a phone, the test button now says why."
   ]
 }
