@@ -1,9 +1,9 @@
 {
-  "version": "1.18.127",
-  "build": 277,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.127/aTAS-v1.18.127.apk",
+  "version": "1.18.128",
+  "build": 279,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.128/aTAS-v1.18.128.apk",
   "notes": [
-    "Managers and admins (Bosma): when someone asks for leave or overtime while aTAS is open, a small card slides in at the top with their photo and name. Press it to review, or swipe it away. Your fingerprint or PIN comes first, then that request opens.",
-    "Managers and admins (Bosma): each request now has its own page. Leave shows the dates, who else is away that week and the days left. Overtime shows the hours next to the shift. Turn Paid on or off, then Approve or Reject, and the next one opens."
+    "Attendance reminders (Bosma, Android): while aTAS is open, a reminder now slides in as the same card as leave and overtime requests. Press it to go to Today, or swipe it away. With aTAS closed, your phone shows it as before.",
+    "The sound of these cards now follows your phone's notification volume, and silent mode silences it."
   ]
 }
