@@ -1,9 +1,12 @@
 {
-  "version": "1.18.128",
-  "build": 279,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.128/aTAS-v1.18.128.apk",
+  "version": "1.18.130",
+  "build": 283,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.130/aTAS-v1.18.130.apk",
   "notes": [
-    "Attendance reminders (Bosma, Android): while aTAS is open, a reminder now slides in as the same card as leave and overtime requests. Press it to go to Today, or swipe it away. With aTAS closed, your phone shows it as before.",
-    "The sound of these cards now follows your phone's notification volume, and silent mode silences it."
+    "Break end, check-out, check-in and overtime reminders (Bosma, Android): while aTAS is open, the card counts down and has the button you need, such as End Break or Check Out. It opens that step; you still confirm with your fingerprint, face or PIN.",
+    "After you punch (Bosma, Android): a card shows the time and what it adds up to, for example \"Break ended at 12:58, 58 minutes, back on time\" or \"Checked out at 17:02, 8 h 4 min worked today\".",
+    "With aTAS closed (Bosma, Android): your phone's reminder names the time, such as \"Shift ends at 17:00\", and has the same button.",
+    "Fixed (Bosma): a request or reminder arriving while aTAS is open but locked now shows as your phone's own notification. Its card was hidden behind the lock.",
+    "Managers and admins (Bosma): Requests now shows leave and overtime from this month and later, not every month. The counts match. Requests still waiting from earlier months are counted under the list; press Show to see them."
   ]
 }
