@@ -1,8 +1,9 @@
 {
-  "version": "1.18.131",
-  "build": 284,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.131/aTAS-v1.18.131.apk",
+  "version": "1.18.132",
+  "build": 286,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.132/aTAS-v1.18.132.apk",
   "notes": [
-    "Cards on the lock screen (Bosma, Android): when aTAS is open but locked, a request or reminder card now shows on the lock screen too, with only the name or the time. Press it, unlock with your fingerprint or PIN, and it opens straight away. A manager no longer needs a second PIN for that request."
+    "Fixed: on some Wi-Fi, sending a leave or overtime request, cancelling one, giving a late reason or confirming a message could stop with \"No answer from the aTAS server ... (Connection reset)\". The app now remembers which connection works on that Wi-Fi and uses it for everything you send.",
+    "If an answer still gets lost, the app checks for you whether it was saved, and sends it again only if it wasn't. Nothing is sent twice."
   ]
 }
