@@ -1,9 +1,9 @@
 {
-  "version": "1.18.125",
-  "build": 272,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.125/aTAS-v1.18.125.apk",
+  "version": "1.18.127",
+  "build": 277,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.127/aTAS-v1.18.127.apk",
   "notes": [
-    "Fixed (Bosma): notifications could not be set up on any phone, so \"Test notification\" stayed on \"Sending...\" and no leave or overtime notification came. Setting up now works, and if the notification service doesn't answer, the app says so.",
-    "Fixed (Bosma): Sign out did nothing in 1.18.123 and 1.18.124. It works again."
+    "Managers and admins (Bosma): when someone asks for leave or overtime while aTAS is open, a small card slides in at the top with their photo and name. Press it to review, or swipe it away. Your fingerprint or PIN comes first, then that request opens.",
+    "Managers and admins (Bosma): each request now has its own page. Leave shows the dates, who else is away that week and the days left. Overtime shows the hours next to the shift. Turn Paid on or off, then Approve or Reject, and the next one opens."
   ]
 }
