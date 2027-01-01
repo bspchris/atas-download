@@ -1,8 +1,8 @@
 {
-  "version": "1.18.135",
-  "build": 294,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.135/aTAS-v1.18.135.apk",
+  "version": "1.18.136",
+  "build": 298,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.136/aTAS-v1.18.136.apk",
   "notes": [
-    "Employees (Bosma): your phone tells you when your leave is approved or rejected, even with aTAS closed. Press it to see your request. The leave type and reason are never in the notification."
+    "Me (Bosma): your annual leave for the year now shows as one bar, with the days carried forward, the new days and the days taken. If any of your days expire, it says how many and by when."
   ]
 }
