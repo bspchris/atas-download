@@ -1,8 +1,12 @@
 {
-  "version": "1.18.136",
-  "build": 298,
-  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.136/aTAS-v1.18.136.apk",
+  "version": "1.18.138",
+  "build": 301,
+  "apk": "https://github.com/bspchris/atas-download/releases/download/v1.18.138/aTAS-v1.18.138.apk",
   "notes": [
-    "Me (Bosma): your annual leave for the year now shows as one bar, with the days carried forward, the new days and the days taken. If any of your days expire, it says how many and by when."
+    "Request leave: choose Single day (one date) or Multiple days (From and To).",
+    "Request leave: one Add attachment button. Press it and choose a PDF of up to 5 MB (Bosma), a picture, or the camera. You see the file's name and size before you send, and managers can open it from the request.",
+    "Today: the small \"i\" beside your status now shows how your day is counted as a picture: a bar of the day, a short sum with your break, and when overtime starts. The rules are the same. In Ramadhan it says \"Ramadhan hours\", and a shift with no break says so.",
+    "Fixed: on a day with two parts (a Friday in Ramadhan, 08:30 to 12:00 and 14:00 to 16:00), Today counted the hours off in between as part of the full day, and as worked time if you stayed checked in. It now counts only the two parts, as History does.",
+    "Managers: an overtime request that aTAS sent by itself is now explained with coloured dots that match the bar, instead of a paragraph. The word \"OT\" is no longer cut off in a short bar."
   ]
 }
